@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 430｜Ink-Pen Almanac: keeps the photograph above and turns the lower half into a black-and-white ink-pen almanac page on a pure white ground. The subject becomes a solid-ink silhouette, revealed inside the black only by reversed white lines, while objects become small icons and data in a hand-drawn grid. Pen line, solid ink, reversed outlines and dense hatching stay black and white only, stern yet wry, with no hues from the photograph. One headline names a concrete object, action or place from the photo beside one English word; cells hold column annotations, some reversed out in white, with no reflective musings. Chinese, when used, is in simplified characters, and the letters share the ink pen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-430 or asks for an ink-pen almanac, solid-ink silhouette or deadpan column notes from a photo.",
+  "short_description": "墨笔黄历：上半留原照片，下半用黑白墨笔收成黄历格里的实心剪影",
+  "zh-CN": {
+    "name": "墨笔黄历",
+    "tagline": "上半留着原照片，下半把主体收成黄历格里的实心墨剪影。",
+    "look": "上半留着原照片，现场的光、色彩和物件都在，这里不加字。下半是纯白底上的黑白墨笔信息图，像黄历：主体收成实心墨剪影，沿中轴压在水平分割线上，只靠反白线在墨黑里显形，旁边的物件变成手绘格栅里的小图标和数据。钢笔墨线、实心墨块、反白勾线和密排线一起用，不取照片的色相，只剩黑与白，对比很强，口气冷峻，又有一点诙谐；格子大小错落，密而有序，重心压低，图文铺满下半的大部分，底边只留发丝般的窄空，其余各边留出匀齐页边，图文不碰边。顶上的标题取照片里的具体物件、动作或地点，旁边并着英文词；格子里是栏目批注，有的反白，不写感悟，语种不限，用到中文时写简体，字和画出自同一支墨笔。",
+    "traits": [
+      "实心墨剪影",
+      "反白线显形",
+      "手绘黄历格栅",
+      "纯白底黑白墨笔",
+      "栏目批注配英文词"
+    ],
+    "good": [
+      "轮廓清楚、能收成一块剪影的单个主体：一把椅子、一只猫、一盆植物、一座灯塔",
+      "旁边有几件能拆成小图标的物件：窗、碗里的配料、身上的衣物",
+      "一个人的动作、一件器物或一处小地方，方便写成冷面的栏目批注"
+    ],
+    "poor": [
+      "人和物件挤成一片的场面，剪影和格子都会糊在一起",
+      "没有清楚轮廓的远景、雾气或一片纹理，剪影立不住",
+      "想在下半留住照片的颜色，或把批注写成抒情感悟",
+      "想用繁体、另一套印刷字，或让图文贴到画边"
+    ]
+  },
+  "en": {
+    "name": "Ink-Pen Almanac",
+    "tagline": "Redraws the photo below as a black-and-white ink almanac of silhouettes, icons and column notes.",
+    "look": "The upper half keeps the photograph: the light, the colour and the things in the scene stay, and no words are added there. The lower half is a black-and-white ink-pen information drawing on a pure white ground, in the manner of an almanac page: the subject becomes a solid-ink silhouette set on the central axis along the horizontal divide, showing itself inside the black only by reversed white lines, while the objects become small icons and data in a hand-drawn grid; pen line, solid ink, reversed outlines and dense hatching work together, no hues are taken from the photo, only black and white at a strong contrast, stern and a little wry. The cells vary in size, dense but orderly, with the weight kept low; image and text cover most of the lower half, a hairline left at the bottom and even margins on the other sides, nothing touching the edge. A headline across the top names a concrete object, action or place from the photo, with an English word beside it; the cells hold column notes, some reversed out in white, with no reflective musings, in any language, Chinese in simplified characters when Chinese is used, the letters drawn with the same ink pen as the picture.",
+    "traits": [
+      "Solid-ink silhouette",
+      "Reversed white lines",
+      "Hand-drawn almanac grid",
+      "Black-and-white ink on white",
+      "Column notes with an English word"
+    ],
+    "good": [
+      "A single subject with a clear outline that can become a silhouette: a chair, a cat, a plant, a lighthouse",
+      "A few separate objects that can become small icons: windows, ingredients in a bowl, clothes",
+      "One person's action, one object, or a small place that can take deadpan column notes"
+    ],
+    "poor": [
+      "A scene where people and objects are packed together, so the silhouette and the grid blur",
+      "A distant view, fog or a plain texture with no clear outline for a silhouette",
+      "A request to keep the photo's colours below, or to write reflective musings",
+      "A request for traditional Chinese characters, a different printed face, or anything touching the edge"
+    ]
+  },
+  "ja": {
+    "name": "墨筆の黄暦",
+    "tagline": "写真の上半分を残し、下を白地の墨筆黄暦にして、主体を墨の影にまとめます。",
+    "look": "上半分は元の写真のまま、その場の光と色と物が残り、ここへ文字は足しません。下半分は純白の地の上の白黒墨筆の情報図で、黄暦の頁のように、主体は中軸に沿い水平の区切り線の上に載る塗りつぶしの墨シルエットになり、墨の中では白く抜いた線だけで形が見え、周りの物は手描きの格子の中の小さなアイコンとデータに変わり、ペンの線、べたの墨、白抜きの輪郭、密なハッチングをあわせ、写真から色相は取らず、黒と白だけの強い対比で、口調は冷ややかで少し皮肉です。格子は大小が混ざり、密でも整い、重心は低く、図と文が下半分のほとんどを占め、下端には髪の毛ほどの空きだけを残し、残りの辺は揃った余白で、図も文も端に触れません。最上段の見出しは写真の中の具体的な物か動作か場所を取り、脇に英単語を添え、マスの中は欄の注で、一部は白抜き、感想は書かず、言語は自由で、中国語なら簡体字、字と絵は同じ墨のペンです。",
+    "traits": [
+      "塗りつぶしの墨シルエット",
+      "白抜きの線で形を見せる",
+      "手描きの黄暦格子",
+      "白地の白黒墨筆",
+      "欄の注と英単語"
+    ],
+    "good": [
+      "輪郭がはっきりして一塊の影になる単体：椅子、猫、鉢植え、灯台",
+      "小さなアイコンに分けられる物がそばにある写真：窓、丼の具、着ている服",
+      "一人の動作、一つの器物、小さな場所など、そっけない欄注にしやすいもの"
+    ],
+    "poor": [
+      "人と物がひしめく場面（影も格子もつぶれてしまいます）",
+      "輪郭の立たない遠景、霧、模様だけの画面",
+      "下半分に写真の色を残したい、または感想文を書きたい場合",
+      "繁体字、別の印刷書体、または図や文を端に付けたい場合"
+    ]
+  },
+  "ko": {
+    "name": "먹붓 황력",
+    "tagline": "위쪽은 사진을 남기고, 아래쪽은 흰 바탕의 먹붓 황력으로 주체를 먹 실루엣으로 모읍니다.",
+    "look": "위쪽은 원래 사진으로, 현장의 빛과 색, 그 자리의 물건이 그대로 있고, 여기에 글자를 더하지 않습니다. 아래쪽은 순백 바탕의 흑백 먹펜 정보 그림으로 황력처럼 보이며, 주체는 중심축을 따라 가로 분할선 위에 선 꽉 찬 먹 실루엣이고, 먹 안에서는 뒤집힌 흰 선으로만 형태가 드러나며, 주변 물건은 손으로 그린 격자 안의 작은 아이콘과 데이터로 바뀌고, 펜 선과 먹 덩어리, 흰 윤곽, 촘촘한 해칭을 함께 쓰며, 사진의 색상은 가져오지 않고 검정과 흰백만 세게 맞붙어 차갑고 조금 건조한 말투가 됩니다. 칸은 크고 작음이 섞여 촘촘하면서도 정돈되고 무게는 아래에 실리며, 그림과 글이 아래쪽의 대부분을 채우고, 밑변만 가는 선을 남기며, 나머지 변은 고른 여백이라 그림도 글도 가장자리에 닿지 않습니다. 맨 위 제목은 사진 속 구체적인 물건이나 동작이나 장소를 잡고 옆에 영어 단어를 붙이며, 칸 안은 난의 주기이고 일부는 흰 글자이며, 감상은 쓰지 않고, 언어는 가리지 않으며, 중국어를 쓰면 간체이고, 글자와 그림은 같은 먹펜입니다.",
+    "traits": [
+      "꽉 찬 먹 실루엣",
+      "뒤집힌 흰 선",
+      "손그림 황력 격자",
+      "흰 바탕의 흑백 먹펜",
+      "난 주기와 영어 단어"
+    ],
+    "good": [
+      "윤곽이 분명해 한 덩어리 실루엣이 되는 하나: 의자, 고양이, 화분, 등대",
+      "옆에 작은 아이콘으로 나눌 물건이 있는 사진: 창, 그릇 속 재료, 옷",
+      "한 사람의 동작, 물건 하나, 작은 장소처럼 건조한 난 주기로 적기 좋은 것"
+    ],
+    "poor": [
+      "사람과 물건이 한데 몰린 장면(실루엣과 격자가 뭉개집니다)",
+      "윤곽이 서지 않는 먼 풍경, 안개, 무늬만 있는 화면",
+      "아래에 사진 색을 남기거나 감상문을 쓰고 싶은 경우",
+      "번체, 다른 인쇄 글꼴, 또는 그림과 글이 가장자리에 닿게 하고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "روزنامة الحبر",
+    "tagline": "يبقي الصورة في الأعلى، ويحوّل الأسفل إلى روزنامة حبر بيضاء وسوداء بظل مصمت.",
+    "look": "يبقى النصف العلوي الصورة كما هي: ضوء المكان ولونه وأشياؤه، ومن دون كلمات تُضاف إليه. يصير النصف السفلي رسماً معلوماتياً بقلم الحبر على أرضية بيضاء خالصة، في هيئة صفحة روزنامة: يُختزل العنصر إلى ظل حبر مصمت يقف على المحور عند خط التقسيم الأفقي، ولا يظهر داخل السواد إلا بخطوط بيضاء معكوسة، وتتحول الأشياء إلى أيقونات صغيرة وبيانات داخل شبكة مرسومة باليد، ويجتمع خط القلم وكتل الحبر والحدود المعكوسة والتظليل الكثيف، بلا ألوان مأخوذة من الصورة، فلا يبقى غير الأسود والأبيض بتباين حاد، بنبرة جادة وفيها سخرية جافة. تتفاوت خانات الشبكة وتبقى كثيفة منتظمة وثقيلة نحو الأسفل، ويملأ الرسم والنص جل النصف السفلي، مع خيط رفيع عند الحافة السفلى وهوامش متساوية في الجهات الأخرى، من غير أن يلمس شيء الحافة. يسمي سطر العنوان في الأعلى شيئاً أو فعلاً أو مكاناً بعينه من الصورة، وإلى جانبه كلمة إنجليزية، وفي الخانات حواشٍ عمودية بعضها أبيض معكوس، بلا خواطر تأملية، وبأي لغة، وإذا وردت الصينية فبالحروف المبسطة، والحروف مرسومة بقلم الحبر نفسه.",
+    "traits": [
+      "ظل حبر مصمت",
+      "خطوط بيضاء معكوسة",
+      "شبكة روزنامة مرسومة",
+      "حبر أسود وأبيض على أبيض",
+      "حواشٍ عمودية وكلمة إنجليزية"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط يصلح ظلاً واحداً: كرسي، قطة، نبتة، منارة",
+      "أشياء متفرقة بجانب العنصر تصلح أيقونات صغيرة: نوافذ، مكونات في وعاء، ثياب",
+      "حركة شخص، أو شيء واحد، أو مكان صغير يحتمل حواشي جادة جافة"
+    ],
+    "poor": [
+      "مشهد يتزاحم فيه الناس والأشياء، فيذوب الظل والشبكة",
+      "منظر بعيد أو ضباب أو نسيج بلا محيط واضح يقف عليه الظل",
+      "طلب إبقاء ألوان الصورة في الأسفل، أو كتابة خواطر تأملية",
+      "طلب صينية تقليدية، أو حرفاً مطبوعاً مختلفاً، أو ملامسة الحافة"
+    ]
+  }
+}

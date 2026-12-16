@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 430"
+  short_description: "墨笔黄历：上半留原照片，下半用黑白墨笔收成黄历格里的实心剪影"
+  default_prompt: "Use $xxd-panel-430 to turn my photo into Ink-Pen Almanac artwork."
