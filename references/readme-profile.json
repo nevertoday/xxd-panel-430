@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 430｜Ink-Pen Almanac: keeps the photograph above and turns the lower half into a black-and-white ink-pen almanac page on a pure white ground. The subject becomes a solid-ink silhouette, revealed inside the black only by reversed white lines, while objects become small icons and data in a hand-drawn grid. Pen line, solid ink, reversed outlines and dense hatching stay black and white only, stern yet wry, with no hues from the photograph. One headline names a concrete object, action or place from the photo beside one English word; cells hold column annotations, some reversed out in white, with no reflective musings. Chinese, when used, is in simplified characters, and the letters share the ink pen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-430 or asks for an ink-pen almanac, solid-ink silhouette or deadpan column notes from a photo.",
-  "short_description": "墨笔黄历：上半留原照片，下半用黑白墨笔收成黄历格里的实心剪影",
+  "short_description": "浓墨大剪影·反白勾线·民俗黄历页：上半留原照片，下半用黑白墨笔收成黄历格里的实心剪影",
   "zh-CN": {
-    "name": "墨笔黄历",
+    "name": "浓墨大剪影·反白勾线·民俗黄历页",
+    "old_name": "墨笔黄历",
+    "open": "把随手拍的照片排成一页黑白老黄历，一本正经地告诉你，今天宜发呆，忌占着椅子不坐。",
+    "points": [
+      {
+        "title": "黑里刻白",
+        "text": "晒太阳的橘猫，金黄的背压成了一大块墨，毛是用白线从黑里一根根挑出来的。一块黑镇在中间，旁边的格子再密也不乱。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "认真地胡说八道",
+        "text": "「3扇×6格 共18格」，窗边空位那张给窗户记了账，又给「发呆值」打了满分。防波堤灯塔那张，「忌」里写着「内卷」和「带走礁石」。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "顺序是先黑后白：主角整个涂成实心黑块，细节再用白线从黑里勾出来，行话叫「正负形反转」。有这么一块黑压着，四周放多少小字都不散。你要做信息量大的画面，就先给它一块最重的黑。",
+    "trick_prompt": "纯白底黑白墨笔信息图，主体概括为实心墨色剪影，用反白细线勾出细节；四周是大小错落的手绘格栅，放小图标和栏目批注，字与画同一支墨笔。",
+    "when": "主角轮廓清楚、旁边又有几样小东西的照片：一把椅子、一碗面、窗台上的猫。",
     "tagline": "上半留着原照片，下半把主体收成黄历格里的实心墨剪影。",
     "look": "上半留着原照片，现场的光、色彩和物件都在，这里不加字。下半是纯白底上的黑白墨笔信息图，像黄历：主体收成实心墨剪影，沿中轴压在水平分割线上，只靠反白线在墨黑里显形，旁边的物件变成手绘格栅里的小图标和数据。钢笔墨线、实心墨块、反白勾线和密排线一起用，不取照片的色相，只剩黑与白，对比很强，口气冷峻，又有一点诙谐；格子大小错落，密而有序，重心压低，图文铺满下半的大部分，底边只留发丝般的窄空，其余各边留出匀齐页边，图文不碰边。顶上的标题取照片里的具体物件、动作或地点，旁边并着英文词；格子里是栏目批注，有的反白，不写感悟，语种不限，用到中文时写简体，字和画出自同一支墨笔。",
     "traits": [
